@@ -13,8 +13,8 @@ license: "CC0-1.0"
 > consciousness-gated ratification process, "the only reliable foundation for
 > legitimate governance") that are no longer used as current project
 > descriptions. See the [revised public proposal](../DECLARATION_OF_SOVEREIGNTY.md)
-> and the [governance](https://mycelix.net/governance.html) /
-> [risks](https://mycelix.net/risks.html) pages for current status.
+> and the [governance](https://github.com/Luminous-Dynamics/mycelix.net/blob/main/governance.html) /
+> [risks](https://github.com/Luminous-Dynamics/mycelix.net/blob/main/risks.html) pages for current status.
 
 # Declaration of Sovereignty
 
