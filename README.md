@@ -1,91 +1,27 @@
-# mycelix.net - Landing Page
+# Mycelix — archived web materials
 
-**Byzantine-Resistant Federated Learning with Proof of Gradient Quality (PoGQ)**
+**Archive notice (2026-12-20):** the former `mycelix.net` domain is no longer controlled by Luminous Dynamics. This repository is retained as a public source archive. It must not be treated as the current Mycelix website, a live service endpoint, or evidence that the former domain is still operated by this project.
 
-## Overview
+## Current source of truth
 
-This is the landing page for mycelix.net, focused on showcasing the PoGQ+Rep innovation for Byzantine-resistant federated learning.
+- **Current project source and maturity disclosures:** https://github.com/Luminous-Dynamics/mycelix
+- **Current organizational entry point:** https://luminousdynamics.io/projects/
+- **Historical governance, risks and philosophy pages:** preserved in this repository for research history and review.
 
-## Key Metrics
+The active Mycelix repository contains the current cluster maturity matrix, build/test status, security disclosures and licensing information. Those current project records supersede older website summaries.
 
-- **100% Attack Detection Rate** at 45% adversarial ratio
-- **45% Byzantine Tolerance** (exceeding traditional 33% BFT limit)
-- **+23pp Accuracy Improvement** over Multi-Krum baseline
+## Why this repository is retained
 
-## Deployment
+These pages document earlier public explanations of Proof of Gradient Quality, decentralized coordination, governance design, risks and philosophical foundations. They are preserved so that historical claims and revisions remain inspectable. Their presence here does not mean that the old public domain remains owned, that the website is currently deployed, or that the described applications are production-ready.
 
-### Option 1: GitHub Pages (Recommended)
+## Hosting
 
-1. Create repository: `Luminous-Dynamics/mycelix.net`
-2. Push this directory to the repository
-3. Enable GitHub Pages in Settings → Pages
-4. Source: Deploy from branch `main` / `(root)`
+The former custom-domain binding is being retired. The `CNAME` file is removed. Do not add `mycelix.net` or any other former domain as a custom domain, redirect, canonical URL, contact address or trusted origin.
 
-### Option 2: Manual Deployment
+GitHub remains the source record for this archive. The current organizational website is built separately as a Leptos static site at `luminousdynamics.io` and is intended for Cloudflare Pages.
 
-```bash
-# Navigate to this directory
-cd /srv/luminous-dynamics/Mycelix-Protocal-Framework/_websites/mycelix.net-pogq
+## Historical material and evidence discipline
 
-# Initialize git
-git init
-git add .
-git commit -m "🚀 Launch mycelix.net: Byzantine-Resistant Federated Learning"
+The prior landing-page draft contained quantitative claims about attack detection, Byzantine tolerance, accuracy gains and healthcare compliance. Those figures are not repeated here as current organizational claims. Any benchmark or compliance statement must be supported by a current, independently reviewable method and evidence in the active project repository.
 
-# Add remote (create repo first on GitHub)
-git remote add origin git@github.com:Luminous-Dynamics/mycelix.net.git
-
-# Push
-git branch -M main
-git push -u origin main
-```
-
-### Option 3: Quick Deploy Script
-
-```bash
-./deploy.sh
-```
-
-## DNS Configuration
-
-DNS is already configured via Cloudflare:
-```
-CNAME mycelix.net -> luminous-dynamics.github.io
-```
-
-Once GitHub Pages is enabled, the site will be live at https://mycelix.net
-
-## Content Strategy
-
-This landing page is **PoGQ-focused** (not full 5-layer protocol):
-
-✅ **DO Highlight**:
-- Proof of Gradient Quality innovation
-- 100% detection, 45% tolerance
-- Healthcare application (HIPAA-compliant)
-- Grand Slam experimental validation
-- Open-source implementation
-
-❌ **DON'T Include**:
-- Full 8-layer protocol vision
-- Mystical/philosophical language
-- Unimplemented features
-- "Infinite Love" or "Sacred" terminology
-
-## Target Audience
-
-1. **Grant Reviewers** (NSF, NIH)
-2. **Academic Researchers** (ML security, FL)
-3. **Healthcare IT** (Hospital CIOs, HIPAA compliance)
-4. **Open-Source Contributors** (GitHub community)
-
-## Related Links
-
-- **Main Repository**: https://github.com/Luminous-Dynamics/mycelix
-- **Whitepaper** (coming Jan 2026): MLSys/ICML submission
-- **Contact**: tristan.stoltz@evolvingresonantcocreationism.com
-
----
-
-**Last Updated**: October 14, 2025
-**Status**: Ready for deployment
+No HIPAA, clinical or regulatory compliance claim should be inferred from this archive.
